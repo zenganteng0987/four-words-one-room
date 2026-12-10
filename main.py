@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Write the one regretted line, with its room, to /output/entry.txt."""
+"""Write the regretted courtroom line to /output/entry.txt."""
 
 import os
 
-ENTRY = "Sister's wedding, mic live, 200 guests quiet: 'Wait — sorry, which one of you is getting married?'"
+ENTRY = (
+    "Jury duty, judge watching, defendant staring: "
+    "'Sorry, Your Honor, I only searched his name to see if he did it.'"
+)
 
 
 def main() -> None:
