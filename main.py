@@ -5,7 +5,7 @@ import os
 
 ENTRY = (
     "Jury duty, judge watching, defendant staring: "
-    "'Sorry, Your Honor, I only searched his name to see if he did it.'"
+    "'Sorry, Your Honor, I only searched him to see if he did it. He did.'"
 )
 
 
